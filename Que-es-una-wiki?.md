@@ -1,1 +1,1 @@
-Welcome to the HemmingtonSquire wiki!
+Una miserable pila de información
